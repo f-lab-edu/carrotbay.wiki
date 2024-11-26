@@ -8,6 +8,6 @@
 - naver hackday conventions
 
 ## wiki 목록 
-[프로젝트 기능](https://github.com/leemanbokgoo/carrotbay/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%8A%A5)
+[프로젝트 기능](https://github.com/f-lab-edu/carrotbay/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%8A%A5)
 
-[Usecase](https://github.com/leemanbokgoo/carrotbay/wiki/UseCase)
+[Usecase](https://github.com/f-lab-edu/carrotbay/wiki/UseCase)
